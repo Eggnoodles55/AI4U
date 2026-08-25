@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AI4U helps you find the right AI tools for your next task in under 60 seconds."
+    />
+    <title>AI4U — Find the perfect AI for your next task</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-glow glow-one" aria-hidden="true"></div>
+    <div class="page-glow glow-two" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="#top" aria-label="AI4U home">
+        <span class="logo-mark">A</span>
+        <span>AI4U</span>
+        <span class="logo-by">by Speedy AI</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#explore">Explore tools</a>
+        <a href="#journeys">AI Journeys</a>
+      </nav>
+      <button class="header-action" type="button" data-scroll-to-search>Find my AI <span>↗</span></button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR PERSONAL AI ADVISOR</div>
+        <h1 id="hero-title">Find the perfect AI<br /><em>for your next task.</em></h1>
+        <p class="hero-copy">Tell us what you want to achieve. We’ll build the right AI toolkit in under 60 seconds.</p>
+
+        <div class="search-shell" id="search-area">
+          <form id="search-form" novalidate>
+            <label class="sr-only" for="task-input">Describe what you need help with</label>
+            <div class="search-input-wrap">
+              <span class="search-spark" aria-hidden="true">✦</span>
+              <input id="task-input" autocomplete="off" placeholder="I need help with…" />
+              <button class="search-submit" type="submit">Find my AI <span>→</span></button>
+            </div>
+          </form>
+          <div class="suggestions" aria-label="Example requests">
+            <span>Try an example:</span>
+            <button type="button" data-prompt="Create a presentation for university">Create a presentation</button>
+            <button type="button" data-prompt="Write my dissertation">Write my dissertation</button>
+            <button type="button" data-prompt="Start a small business">Start a business</button>
+          </div>
+        </div>
+
+        <p class="trust-line"><span>✦</span> Curated advice, not a paid ranking <span class="trust-divider">•</span> 100+ tools reviewed</p>
+      </section>
+
+      <section class="featured-tools section-wrap" aria-labelledby="featured-title">
+        <div class="section-heading compact-heading">
+          <p class="section-kicker">START HERE</p>
+          <h2 id="featured-title">What do you want to make easier?</h2>
+        </div>
+        <div class="category-grid" id="explore">
+          <button class="category-card card-study" type="button" data-prompt="Help me study and revise better">
+            <span class="category-icon">↗</span><span>Study &amp; learn</span><small>22 tools</small>
+          </button>
+          <button class="category-card card-create" type="button" data-prompt="Help me create images and designs">
+            <span class="category-icon">✦</span><span>Create &amp; design</span><small>18 tools</small>
+          </button>
+          <button class="category-card card-work" type="button" data-prompt="Help me work smarter and save time">
+            <span class="category-icon">⌁</span><span>Work smarter</span><small>31 tools</small>
+          </button>
+          <button class="category-card card-build" type="button" data-prompt="Help me build a website or app">
+            <span class="category-icon">⌘</span><span>Code &amp; build</span><small>27 tools</small>
+        </div>
+      </section>
+
+      <section class="results-section section-wrap" id="results" hidden aria-live="polite">
+        <div class="result-intro">
+          <p class="section-kicker">YOUR PERSONALISED AI STACK</p>
+          <h2 id="result-title">Here’s your best starting point.</h2>
+          <button class="text-button" id="reset-search" type="button">Try another task <span>↗</span></button>
+        </div>
+        <div class="result-layout">
+          <article class="featured-result">
+            <div class="result-rank"><span>01</span> Best overall</div>
+            <div class="tool-head">
+              <div class="tool-logo logo-gamma">G</div>
+              <div><h3 id="primary-name">Gamma</h3><p id="primary-tagline">Turn ideas into beautiful stories.</p></div>
+              <span class="match-score"><b>95</b>% match</span>
+            </div>
+            <p id="primary-reason" class="result-reason">A fast, polished way to get from a blank page to a shareable presentation.</p>
+            <div class="tool-tags" id="primary-tags"><span>Free plan</span><span>Easy to learn</span><span>Web</span></div>
+            <button class="tool-link" type="button">See why it fits <span>→</span></button>
+          </article>
+          <aside class="supporting-results" aria-label="Supporting recommendations">
+            <p class="supporting-label">Complete your stack</p>
+            <div id="supporting-tools"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="how-section section-wrap" id="how-it-works" aria-labelledby="how-title">
+        <div class="section-heading">
+          <p class="section-kicker">NO RABBIT HOLES</p>
+          <h2 id="how-title">Good AI advice should be simple.</h2>
+          <p>We cut through the noise, explain the trade-offs, and get you moving.</p>
+        </div>
+        <ol class="steps-list">
+          <li><span class="step-number">01</span><div><h3>Tell us the goal</h3><p>Use your own words. No filters, jargon, or forms to fight with.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>Get an honest shortlist</h3><p>We compare what matters: price, ease of use, privacy, and quality.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>Build your stack</h3><p>See how the best tools work together, not just which one wins.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="journey-section" id="journeys" aria-labelledby="journey-title">
+        <div class="journey-content">
+          <div class="section-heading dark-heading">
+            <p class="section-kicker">THE AI JOURNEY</p>
+            <h2 id="journey-title">One goal.<br /><em>A smarter way through.</em></h2>
+            <p>AI4U doesn’t just hand you a tool. It shows you the best sequence to turn an idea into something real.</p>
+          </div>
+          <button class="inverted-button" type="button" data-prompt="I want to launch a podcast">Plan my next project <span>→</span></button>
+        </div>
+        <div class="journey-map" aria-label="Example podcast AI journey">
+          <div class="journey-caption">I want to launch a podcast</div>
+          <div class="journey-line" aria-hidden="true"></div>
+          <div class="journey-step j-step-1"><span class="journey-icon">⌕</span><small>Research</small><strong>Perplexity</strong></div>
+          <div class="journey-step j-step-2"><span class="journey-icon">✦</span><small>Script</small><strong>ChatGPT</strong></div>
+          <div class="journey-step j-step-3"><span class="journey-icon">〰</span><small>Voice</small><strong>ElevenLabs</strong></div>
+          <div class="journey-step j-step-4"><span class="journey-icon">◈</span><small>Artwork</small><strong>Canva</strong></div>
+        </div>
+      </section>
+
+      <section class="proof-section section-wrap" aria-labelledby="proof-title">
+        <div class="proof-copy">
+          <p class="section-kicker">BUILT FOR BETTER DECISIONS</p>
+          <h2 id="proof-title">Tools change.<br />Good guidance doesn’t.</h2>
+        </div>
+        <div class="proof-items">
+          <div><strong>100<span>+</span></strong><p>AI tools manually reviewed</p></div>
+          <div><strong>60<span>s</span></strong><p>To find your next tool</p></div>
+          <div><strong>0</strong><p>Paid placements in recommendations</p></div>
+        </div>
+      </section>
+
+      <section class="final-cta section-wrap" aria-labelledby="cta-title">
+        <p class="section-kicker">YOUR NEXT MOVE</p>
+        <h2 id="cta-title">Stop searching.<br /><em>Start making.</em></h2>
+        <button class="big-cta" type="button" data-scroll-to-search>Find my perfect AI <span>→</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="logo" href="#top"><span class="logo-mark">A</span><span>AI4U</span><span class="logo-by">by Speedy AI</span></a>
+      <p>Helping people make better decisions about AI.</p>
+      <p>© <span id="year"></span> Speedy AI</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
