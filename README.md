@@ -26,7 +26,7 @@ Open `index.html` in a browser, or serve this folder with any static web server.
 1. Replace sample recommendations with a reviewed tool database.
 2. Add individual tool and comparison pages.
 3. Add a mailing-list waitlist and privacy policy.
-4. Add analytics with consent controls where required.
+4. ~~Add analytics with consent controls where required.~~ ✅ Vercel Web Analytics enabled
 5. Add affiliate links only after approval, with clear on-page disclosures.
 
 ## Project principles
