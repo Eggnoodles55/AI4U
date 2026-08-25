@@ -1,0 +1,23 @@
+{
+  "name": "ai4u",
+  "version": "1.0.0",
+  "description": "AI4U helps people find the right AI tools for their next task. This repository contains the first interactive landing-page prototype.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Eggnoodles55/AI4U.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Eggnoodles55/AI4U/issues"
+  },
+  "homepage": "https://github.com/Eggnoodles55/AI4U#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
